@@ -3,6 +3,7 @@ resolver = "2"
 members = [
     "crates/sandbox-core",
     "crates/edge-pool",
+    "crates/edge-server",
 ]
 exclude = [
     "guests/echo-agent",
