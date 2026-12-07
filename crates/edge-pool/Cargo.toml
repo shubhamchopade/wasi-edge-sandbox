@@ -1,0 +1,16 @@
+[package]
+name = "edge-pool"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+sandbox-core = { path = "../sandbox-core" }
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+futures.workspace = true
