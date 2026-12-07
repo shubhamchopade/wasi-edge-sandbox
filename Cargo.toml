@@ -4,6 +4,7 @@ members = [
     "crates/sandbox-core",
     "crates/edge-pool",
     "crates/edge-server",
+    "crates/sandbox-cli",
 ]
 exclude = [
     "guests/echo-agent",
